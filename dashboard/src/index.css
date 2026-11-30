@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+/*
+ * Светлая тема дашборда.
+ * Палитра кластеров едина для всех графиков: CSS-переменные ниже используются
+ * и в 3D-сцене (three), и в echarts, и в таблицах.
+ */
+:root {
+  --cluster-1: #2563eb; /* синий */
+  --cluster-2: #ea580c; /* оранжевый */
+  --cluster-3: #16a34a; /* зелёный */
+  --cluster-4: #9333ea; /* фиолетовый */
+  --cluster-5: #0d9488; /* бирюзовый */
+  --cluster-6: #db2777; /* розовый */
+  --noise: #9ca3af; /* серый шум */
+
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+}
+
+html {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+}
+
+/* Скроллбар в светлой теме */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
